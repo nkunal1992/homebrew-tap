@@ -1,6 +1,6 @@
 cask "trakisilo" do
-  version "2.1.17"
-  sha256 "384470f7c60c4bd6a546f25219e44cc7495b2a8fd2fe3e3aedee6dea62c18925"
+  version "2.1.20"
+  sha256 "41818af82a1841c608fcd927e21c8b780a62996d3bb02af7777bc55c8f5f73a0"
 
   url "https://github.com/nkunal1992/Trakisilo-site/releases/download/v#{version}/Trakisilo_#{version}_universal.dmg"
   name "Trakisilo"
